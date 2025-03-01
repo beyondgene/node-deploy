@@ -1,0 +1,30 @@
+{
+    "name": "nodebird",
+    "version": "0.0.1",
+    "description": "익스프레스로 만드는 SNS 서비스",
+    "main": "server.js",
+    "scripts": {
+        "start": "cross-env NODE_ENV=production PORT=80 pm2 start server.js -i 0",
+        "dev": "nodemon server",
+        "test": "jest",
+        "coverage": "jest --coverage"
+    },
+    "author": "YoungGene",
+    "license": "MIT",
+    "devDependencies": {
+        "artillery": "^2.0.21",
+        "jest": "^29.7.0",
+        "supertest": "^7.0.0"
+    },
+    "dependencies": {
+        "connect-redis": "^8.0.1",
+        "cross-env": "^7.0.3",
+        "csurf": "^1.10.0",
+        "helmet": "^8.0.0",
+        "hpp": "^0.2.3",
+        "pm2": "^5.4.3",
+        "redis": "^4.7.0",
+        "sanitize-html": "^2.14.0",
+        "winston": "^3.17.0"
+    }
+}
